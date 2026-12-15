@@ -46,6 +46,9 @@ export default function Home() {
               <a href="#how-it-works" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors">
                 How It Works
               </a>
+              <a href="#about" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors">
+                About
+              </a>
               <a href="#market" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors">
                 Market
               </a>
@@ -80,6 +83,7 @@ export default function Home() {
               { href: "#problem", label: "The Problem" },
               { href: "#solution", label: "Our Solution" },
               { href: "#how-it-works", label: "How It Works" },
+              { href: "#about", label: "About" },
               { href: "#market", label: "Market" },
               { href: "#contact", label: "Contact" },
               { href: "https://app.payverify.ng/partners/banks", label: "Partners" },
@@ -568,6 +572,41 @@ export default function Home() {
         </div>
       </section>
 
+      {/* About */}
+      <section id="about" className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="inline-flex items-center gap-2 bg-primary-light text-primary px-4 py-2 rounded-full text-sm font-medium mb-4">
+            <Building2 className="w-4 h-4" />
+            About
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+            About PayVerify
+          </h2>
+          <p className="text-lg text-gray-600 leading-relaxed mb-6">
+            PayVerify is a payment-verification and confirmation layer built in
+            Nigeria to stop staff from diverting customer payments. We help
+            customers confirm, before they pay, that money is going to a
+            business&apos;s official, verified account &mdash; and we confirm to the
+            business the moment payment is received. PayVerify never holds,
+            moves, or settles funds.
+          </p>
+          <p className="text-lg text-gray-600 leading-relaxed mb-8">
+            PayVerify is a product of The Bridge-Works Ltd (RC 9572531), a
+            technology company registered in Nigeria and based in Lagos. Our
+            mission is simple: make every merchant payment verifiable and every
+            naira traceable &mdash; protecting businesses, their customers, and the
+            banks that serve them.
+          </p>
+          <a
+            href="/about"
+            className="inline-flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-xl text-base font-semibold hover:bg-primary-dark transition-colors"
+          >
+            Learn more about us
+            <ArrowRight className="w-5 h-5" />
+          </a>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-primary">
         <div className="max-w-4xl mx-auto text-center">
@@ -741,6 +780,11 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">Company</h4>
               <ul className="space-y-2 text-sm text-gray-400">
+                <li>
+                  <a href="/about" className="hover:text-white transition-colors">
+                    About
+                  </a>
+                </li>
                 <li>
                   <a href="#market" className="hover:text-white transition-colors">
                     Market
