@@ -307,7 +307,7 @@ export default function Home() {
               {
                 icon: <Globe className="w-6 h-6" />,
                 title: "Bank-Agnostic",
-                desc: "Works with any bank or wallet. Customers pay via their preferred method. PayVerify doesn\u2019t alter existing bank clearing or switching infrastructure.",
+                desc: "Works with any bank or wallet. Customers pay via their preferred method. PayVerify doesn\u2019t alter existing bank clearing or switching infrastructure \u2014 it verifies and confirms, and never holds, moves, or settles your money.",
                 color: "bg-teal-50 text-teal-600",
               },
               {
@@ -692,7 +692,7 @@ export default function Home() {
               </div>
               <p className="text-sm text-gray-400 leading-relaxed">
                 Merchant-layer payment validation for Nigeria. Preventing staff
-                payment diversion with verified QR codes.
+                payment diversion with verified QR codes. PayVerify never holds or moves your money.
               </p>
             </div>
             <div>
@@ -742,17 +742,17 @@ export default function Home() {
               <h4 className="font-semibold mb-4">Legal</h4>
               <ul className="space-y-2 text-sm text-gray-400">
                 <li>
-                  <a href="#" className="hover:text-white transition-colors">
+                  <a href="/privacy" className="hover:text-white transition-colors">
                     Privacy Policy
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="hover:text-white transition-colors">
-                    Terms of Service
+                  <a href="/terms" className="hover:text-white transition-colors">
+                    Terms &amp; Conditions
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="hover:text-white transition-colors">
+                  <a href="/aml" className="hover:text-white transition-colors">
                     AML Policy
                   </a>
                 </li>
@@ -761,7 +761,7 @@ export default function Home() {
           </div>
           <div className="border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-sm text-gray-500">
-              &copy; 2025 PayVerify. All rights reserved.
+              &copy; 2026 PayVerify. A product of The Bridge-Works Ltd (RC 9572531). All rights reserved.
             </p>
             <p className="text-sm text-gray-500">
               Built in Lagos, Nigeria.
